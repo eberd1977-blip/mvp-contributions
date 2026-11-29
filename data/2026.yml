@@ -134,7 +134,7 @@
   area: Microsoft Security / Defender (AI agents)
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7526657197070512128/"
-  metric: "LinkedIn al 2026-11-22: 257 impresiones, 147 miembros alcanzados, 0 reacciones"
+  metric: "LinkedIn al 2026-11-29: 265 impresiones, 0 reacciones"
   role: Author
   impact: "Post comunitario con captura oficial sobre el inventario de agentes de IA locales y servidores MCP en Defender."
   status: published
@@ -144,7 +144,7 @@
   area: Microsoft Foundry / GitHub Copilot
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7527006057932406784/"
-  metric: "LinkedIn al 2026-11-22: 119 impresiones, 76 miembros alcanzados, 3 reacciones, 1 comentario, 39 vistas de video (14 s promedio)"
+  metric: "LinkedIn al 2026-11-29: 123 impresiones, 3 reacciones"
   role: Author
   impact: "Post comunitario con video sobre usar Foundry Local como modelo local para GitHub Copilot."
   status: published
@@ -174,7 +174,7 @@
   area: Microsoft Copilot / Copilot Studio
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528090004900802561/"
-  metric: "LinkedIn al 2026-11-22: 70 impresiones, 25 miembros alcanzados, 1 reacción, 21 vistas de video (10 s promedio)"
+  metric: "LinkedIn al 2026-11-29: 80 impresiones, 1 reacción"
   role: Author
   impact: "Post comunitario con video sobre la llegada de Claude Fable 5.2 a Copilot Cowork y Copilot Studio, con Work IQ y control del admin."
   status: published
@@ -184,7 +184,7 @@
   area: Azure / Data & AI
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528237408321024000/"
-  metric: "LinkedIn al 2026-11-22: 84 impresiones, 23 miembros alcanzados, 1 reacción, 24 vistas de video (17 s promedio), 2 clics"
+  metric: "LinkedIn al 2026-11-29: 94 impresiones, 1 reacción"
   role: Author
   impact: "Post con video compartiendo la acreditación Azure Databricks Platform Architect (credencial 1f0498d1-4025-4135-9942-dd1b9008540f)."
   status: published
@@ -194,7 +194,7 @@
   area: Copilot Studio / GitHub Copilot (MCP)
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:share:7528513098803154945/"
-  metric: "LinkedIn al 2026-11-22: 171 impresiones, 80 miembros alcanzados, 4 reacciones, 1 repost, 1 clic"
+  metric: "LinkedIn al 2026-11-29: 195 impresiones, 4 reacciones, 1 repost"
   role: Author
   impact: "Post comunitario con captura oficial sobre el servidor MCP de Copilot Studio para crear, probar y publicar agentes desde el editor."
   status: published
@@ -204,7 +204,7 @@
   area: AI Platform / Microsoft Foundry
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528814424652931073/"
-  metric: "LinkedIn al 2026-11-22: 45 impresiones, 19 miembros alcanzados, 0 reacciones, 14 vistas de video (18 s promedio)"
+  metric: "LinkedIn al 2026-11-29: 56 impresiones, 0 reacciones"
   role: Author
   impact: "Post comunitario con video sobre el ciclo de mejora continua de agentes en Foundry anunciado en Ignite 2026: Insights, agent optimizer y validación con evaluaciones."
   status: published
@@ -244,7 +244,7 @@
   area: Microsoft 365 Copilot
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7529166269980303360/"
-  metric: "LinkedIn al 2026-11-22: 71 impresiones, 33 miembros alcanzados, 2 reacciones, 28 vistas de video (7 s promedio)"
+  metric: "LinkedIn al 2026-11-29: 98 impresiones, 2 reacciones"
   role: Author
   impact: "Post comunitario con video sobre Copilot Code anunciado en Ignite 2026: apps alojadas en el tenant con Copilot Managed Runtime (GA) y gestionadas desde el centro de administración de Microsoft 365."
   status: published
@@ -264,7 +264,7 @@
   area: Copilot Studio / Microsoft 365 agents
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7530642364302942208/"
-  metric: ""
+  metric: "LinkedIn al 2026-11-29: 97 impresiones, 30 miembros alcanzados, 1 reacción, 1 repost, 28 vistas de video (15 s promedio), 1 clic"
   role: Author
   impact: "Post comunitario con video: qué es nuevo (identidad M365 para agentes propios, 100 Copilot Credits/agente/mes + uso) vs. qué no; fechas de preview en Frontier (Autopilot 24/11, Copilot Studio 1/12, Foundry sin fecha) y link a sesión oficial de Ignite."
   status: published
@@ -344,9 +344,19 @@
   area: Microsoft Foundry / Azure AI Speech
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7531022051072196608/"
-  metric: ""
+  metric: "LinkedIn al 2026-11-29: 213 impresiones, 62 miembros alcanzados, 6 reacciones, 1 comentario, 1 repost, 54 vistas de video (16 s promedio), 5 clics"
   role: Author
   impact: "Post comunitario con video de demo del traductor open source (MIT) con Azure AI Speech y GPT Realtime Translate de Foundry."
+  status: published
+- date: '2026-11-25'
+  type: Article/Blog
+  title: "GitHub Copilot browser use en public preview: probar tu web app desde el navegador"
+  area: GitHub Copilot
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:activity:7531368573349556224/"
+  metric: "LinkedIn al 2026-11-29: 86 impresiones, 26 miembros alcanzados, 1 reacción, 11 vistas de video (7 s promedio)"
+  role: Author
+  impact: "Post comunitario con video sobre browser use de GitHub Copilot en public preview: probar la app, completar formularios y traer datos en el navegador, desde CLI, la app, VS Code y JetBrains."
   status: published
 - date: '2026-11-26'
   type: Article/Blog
@@ -354,7 +364,7 @@
   area: Microsoft Copilot / AI Agents
   language: Spanish
   url: "https://www.linkedin.com/posts/eberdperez_microsoft365copilot-aiagents-futureofwork-share-7531738672795381760-J2ri/"
-  metric: ""
+  metric: "LinkedIn al 2026-11-29: 115 impresiones, 45 miembros alcanzados, 1 reacción, 1 clic"
   role: Author
   impact: "Post comunitario con captura sobre Autopilot en Copilot y cómo delegar pendientes en lenguaje natural."
   status: published
@@ -364,7 +374,7 @@
   area: Microsoft Copilot / Microsoft 365
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532075975682170882/"
-  metric: ""
+  metric: "LinkedIn al 2026-11-29: 90 impresiones, 56 miembros alcanzados, 4 reacciones, 39 vistas de video (40 s promedio)"
   role: Author
   impact: "Post comunitario con video sobre coautoría de documentos de Office dentro de Copilot."
   status: published
