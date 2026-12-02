@@ -378,3 +378,89 @@
   role: Author
   impact: "Post comunitario con video sobre coautoría de documentos de Office dentro de Copilot."
   status: published
+- date: '2026-11-30'
+  type: Online Support
+  title: "Recommended way to inventory Copilot Studio and Foundry agents programmatically"
+  area: Copilot Studio / Microsoft Foundry / Agent 365 (governance, inventory)
+  language: English
+  url: "https://learn.microsoft.com/en-us/answers/questions/6087022/recommended-way-to-inventory-copilot-studio-and-fo#answer-13070766"
+  role: Answerer
+  status: published
+- date: '2026-11-30'
+  type: Online Support
+  title: "Foundry Agent Service tools in UAE North (web search, Web IQ y DPA)"
+  area: Microsoft Foundry (data residency, tools governance)
+  language: English
+  url: "https://learn.microsoft.com/en-us/answers/questions/6085786/foundry-agent-service-tools-in-uae-north#answer-13070769"
+  role: Answerer
+  status: published
+- date: '2026-12-02'
+  type: Online Support
+  title: "Foundry conversations return 404 after ~60 days (retención de conversaciones)"
+  area: Microsoft Foundry / Foundry Agent Service (data retention, basic vs standard setup)
+  language: English
+  url: "https://learn.microsoft.com/en-us/answers/questions/6067226/foundry-conversations-return-404-after-60-days-eve#answer-13074491"
+  role: Answerer
+  status: published
+  metric: ""
+  impact: "Respuesta en Microsoft Q&A: retención documentada de 60 días en basic setup (404 esperado), TTL configurable en run-state-v1 con standard setup (proyecto nuevo), copia propia del historial y manejo del 404."
+- date: '2026-12-02'
+  type: Online Support
+  title: "Private connectivity DNS compared: Azure Private Endpoint + Private DNS zones vs AWS PrivateLink"
+  area: Azure infrastructure / Private Link, Private DNS, Azure Policy (hub-and-spoke a escala)
+  language: English
+  url: "https://learn.microsoft.com/en-us/answers/questions/6079459/private-connectivity-dns-compared-azure-private-en#answer-13074501"
+  role: Answerer
+  status: published
+  metric: ""
+  impact: "Respuesta en Microsoft Q&A: zonas privatelink centralizadas, resolución vía hub, policies Deny + DeployIfNotExists con Private DNS Zone Contributor, PE locales en spokes y forwarders on-prem a la zona pública."
+- date: '2026-12-02'
+  type: Open Source / Sample Code
+  title: "MicrosoftDocs/azure-docs PR #128961: Document the auditAction effect (Azure/azure-policy #1622)"
+  area: Azure Policy (effects, documentation)
+  language: English
+  url: "https://github.com/MicrosoftDocs/azure-docs/pull/128961"
+  metric: ""
+  role: Contributor
+  impact: "PR de documentación en Learn (issue Azure/azure-policy #1622): agrega auditAction a la lista de efectos y una sección AuditAction en effect-deny-action.md, basada en el built-in de MFA y el tutorial oficial. Comentario en el issue: https://github.com/Azure/azure-policy/issues/1622#issuecomment-7357581273"
+  status: published
+- date: '2026-12-02'
+  type: Open Source / Sample Code
+  title: "Azure-Samples/AI-Gateway PR #415: Escape the error text in the prm-graphapi auth callback"
+  area: Azure API Management / AI Gateway (MCP server security)
+  language: English
+  url: "https://github.com/Azure-Samples/AI-Gateway/pull/415"
+  metric: ""
+  role: Contributor
+  impact: "PR en Azure-Samples/AI-Gateway (fix #412): corrige un XSS reflejado en /auth/callback escapando el parámetro error con html.escape."
+  status: published
+- date: '2026-12-02'
+  type: Product Feedback / Open Source
+  title: "Azure-Samples/simple-foundry-hosted-agent-python-aigateway #40: PUT on the default AI gateway workspace"
+  area: Microsoft Foundry / Azure API Management AI Gateway (Bicep)
+  language: English
+  url: "https://github.com/Azure-Samples/simple-foundry-hosted-agent-python-aigateway/issues/40#issuecomment-7357591425"
+  metric: ""
+  role: Contributor
+  impact: "Explicación del error (aigateways/workspaces es read-only, solo GET/HEAD/LIST/PATCH) con workaround: referencia existing y PATCH vía az rest para políticas del workspace."
+  status: published
+- date: '2026-12-02'
+  type: Product Feedback / Open Source
+  title: "Azure/bicep-registry-modules #7663: PIM SubjectNotFound with a group principal"
+  area: Azure Verified Modules / Privileged Identity Management
+  language: English
+  url: "https://github.com/Azure/bicep-registry-modules/issues/7663#issuecomment-7357592073"
+  metric: ""
+  role: Contributor
+  impact: "Análisis del módulo AVM de PIM: grupos soportados, principalType no configurable en schedule requests, posible causa en el grupo restaurado (preview) y pasos para aislar el problema."
+  status: published
+- date: '2026-12-02'
+  type: Open Source / Sample Code
+  title: "Azure/azclips PR #1543: [Identity] Validate resource restriction values in CLI and PowerShell"
+  area: Managed Identities / Azure CLI and PowerShell (azclips)
+  language: English
+  url: "https://github.com/Azure/azclips/pull/1543"
+  metric: ""
+  role: Contributor
+  impact: "PR en Azure/azclips (fix #1520): nuevo ResourceRestrictionValidator para --resource-restriction y -ResourceRestriction, mensajes claros para JSON inválido y tests actualizados."
+  status: published

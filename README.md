@@ -12,13 +12,13 @@ Tracker público de contribuciones comunitarias hacia Microsoft MVP
 
 ## 2026
 
-38 entradas publicadas:
+47 entradas publicadas:
 
 - 17 Article/Blog
-- 17 Online Support
+- 21 Online Support
 - 1 Open Source Project
-- 2 Open Source / Sample Code
-- 1 Product Feedback / Open Source
+- 5 Open Source / Sample Code
+- 3 Product Feedback / Open Source
 
 | Fecha | Tipo | Título | Plataforma | Métrica |
 | --- | --- | --- | --- | --- |
@@ -60,6 +60,15 @@ Tracker público de contribuciones comunitarias hacia Microsoft MVP
 | 2026-11-25 | Article/Blog | [GitHub Copilot browser use en public preview: probar tu web app desde el navegador](https://www.linkedin.com/feed/update/urn:li:activity:7531368573349556224/) | LinkedIn | LinkedIn al 2026-11-29: 86 impresiones, 26 miembros alcanzados, 1 reacción, 11 vistas de video (7 s promedio) |
 | 2026-11-26 | Article/Blog | [Autopilot en Microsoft Copilot (Frontier): agente personal en la nube con identidad y memoria propias](https://www.linkedin.com/posts/eberdperez_microsoft365copilot-aiagents-futureofwork-share-7531738672795381760-J2ri/) | LinkedIn | LinkedIn al 2026-11-29: 115 impresiones, 45 miembros alcanzados, 1 reacción, 1 clic |
 | 2026-11-27 | Article/Blog | [Office in Copilot en GA: Word, Excel y PowerPoint dentro de la app de Copilot](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532075975682170882/) | LinkedIn | LinkedIn al 2026-11-29: 90 impresiones, 56 miembros alcanzados, 4 reacciones, 39 vistas de video (40 s promedio) |
+| 2026-11-30 | Online Support | [Recommended way to inventory Copilot Studio and Foundry agents programmatically](https://learn.microsoft.com/en-us/answers/questions/6087022/recommended-way-to-inventory-copilot-studio-and-fo#answer-13070766) | Microsoft Q&A | **pending** |
+| 2026-11-30 | Online Support | [Foundry Agent Service tools in UAE North (web search, Web IQ y DPA)](https://learn.microsoft.com/en-us/answers/questions/6085786/foundry-agent-service-tools-in-uae-north#answer-13070769) | Microsoft Q&A | **pending** |
+| 2026-12-02 | Online Support | [Foundry conversations return 404 after ~60 days (retención de conversaciones)](https://learn.microsoft.com/en-us/answers/questions/6067226/foundry-conversations-return-404-after-60-days-eve#answer-13074491) | Microsoft Q&A | **pending** |
+| 2026-12-02 | Online Support | [Private connectivity DNS compared: Azure Private Endpoint + Private DNS zones vs AWS PrivateLink](https://learn.microsoft.com/en-us/answers/questions/6079459/private-connectivity-dns-compared-azure-private-en#answer-13074501) | Microsoft Q&A | **pending** |
+| 2026-12-02 | Open Source / Sample Code | [MicrosoftDocs/azure-docs PR #128961: Document the auditAction effect (Azure/azure-policy #1622)](https://github.com/MicrosoftDocs/azure-docs/pull/128961) | GitHub | **pending** |
+| 2026-12-02 | Open Source / Sample Code | [Azure-Samples/AI-Gateway PR #415: Escape the error text in the prm-graphapi auth callback](https://github.com/Azure-Samples/AI-Gateway/pull/415) | GitHub | **pending** |
+| 2026-12-02 | Product Feedback / Open Source | [Azure-Samples/simple-foundry-hosted-agent-python-aigateway #40: PUT on the default AI gateway workspace](https://github.com/Azure-Samples/simple-foundry-hosted-agent-python-aigateway/issues/40#issuecomment-7357591425) | GitHub | **pending** |
+| 2026-12-02 | Product Feedback / Open Source | [Azure/bicep-registry-modules #7663: PIM SubjectNotFound with a group principal](https://github.com/Azure/bicep-registry-modules/issues/7663#issuecomment-7357592073) | GitHub | **pending** |
+| 2026-12-02 | Open Source / Sample Code | [Azure/azclips PR #1543: [Identity] Validate resource restriction values in CLI and PowerShell](https://github.com/Azure/azclips/pull/1543) | GitHub | **pending** |
 
 ## Repo
 
