@@ -379,6 +379,56 @@
   impact: "Post comunitario con video sobre coautoría de documentos de Office dentro de Copilot."
   status: published
 - date: '2026-11-30'
+  type: Article/Blog
+  title: "Presupuesto por agente en Copilot Studio: spending policies de Agent 365 cost management"
+  area: Copilot Studio / Agent 365 cost management
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533164759005917185/"
+  metric: ""
+  role: Author
+  impact: "Post comunitario con video sobre spending policies (public preview): presupuesto, alertas y prepago o pay-as-you-go por agente o entorno."
+  status: published
+- date: '2026-12-01'
+  type: Article/Blog
+  title: "Copilot Workspaces: la evolución de Copilot Notebooks, en Frontier y en diciembre para todos"
+  area: Microsoft Copilot / Microsoft 365
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:share:7533525379865776129/"
+  metric: ""
+  role: Author
+  impact: "Post comunitario con captura sobre el espacio compartido de equipo en Copilot."
+  status: published
+- date: '2026-12-03'
+  type: Article/Blog
+  title: "Copilot sin una suscripción de Microsoft 365: desde el 1 de diciembre"
+  area: Microsoft Copilot / licenciamiento
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:activity:7534376654455037952/"
+  metric: ""
+  role: Author
+  impact: "Post comunitario con video sobre la compra de Copilot sin Microsoft 365, una duda frecuente en propuestas."
+  status: published
+- date: '2026-12-04'
+  type: Article/Blog
+  title: "Microsoft Entra High Assurance (preview): Verified ID + Face Check para alta, acceso sensible y recuperación de cuenta"
+  area: Microsoft Entra / Identity security
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:activity:7534750725889748992/"
+  metric: ""
+  role: Author
+  impact: "Post comunitario con captura oficial sobre High Assurance (preview): Verified ID con un documento y Face Check con prueba de vida, para el alta, el acceso a apps o reuniones sensibles y la recuperación de cuenta."
+  status: published
+- date: '2026-12-04'
+  type: Article/Blog
+  title: "HTML list views en Copilot en SharePoint: listas convertidas en dashboards HTML en vivo"
+  area: Microsoft 365 Copilot / SharePoint
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:activity:7534751065167273984/"
+  metric: ""
+  role: Author
+  impact: "Post comunitario con video sobre HTML list views: Copilot convierte una lista o biblioteca de SharePoint en un dashboard HTML en vivo, guardado como una vista más de la lista."
+  status: published
+- date: '2026-11-30'
   type: Online Support
   title: "Recommended way to inventory Copilot Studio and Foundry agents programmatically"
   area: Copilot Studio / Microsoft Foundry / Agent 365 (governance, inventory)
@@ -463,4 +513,14 @@
   metric: ""
   role: Contributor
   impact: "PR en Azure/azclips (fix #1520): nuevo ResourceRestrictionValidator para --resource-restriction y -ResourceRestriction, mensajes claros para JSON inválido y tests actualizados."
+  status: published
+- date: '2026-12-04'
+  type: Online Support
+  title: "Microsoft Copilot Studio – Licensing & Requirements (tenant pack vs user license, publicar en SharePoint)"
+  area: Copilot Studio (licenciamiento, publicación en SharePoint)
+  language: English
+  url: "https://learn.microsoft.com/en-us/answers/questions/6090436/microsoft-copilot-studio-licensing-requirements#answer-13078147"
+  metric: ""
+  role: Answerer
+  impact: "Aclaré que hace falta el tenant pack de Copilot Credits + Copilot Studio User License (gratis) para el maker, que el trial no permite publicar, que los usuarios finales no necesitan licencia y cómo desplegar en SharePoint."
   status: published

@@ -12,10 +12,10 @@ Tracker público de contribuciones comunitarias hacia Microsoft MVP
 
 ## 2026
 
-47 entradas publicadas:
+53 entradas publicadas:
 
-- 17 Article/Blog
-- 21 Online Support
+- 22 Article/Blog
+- 22 Online Support
 - 1 Open Source Project
 - 5 Open Source / Sample Code
 - 3 Product Feedback / Open Source
@@ -60,6 +60,11 @@ Tracker público de contribuciones comunitarias hacia Microsoft MVP
 | 2026-11-25 | Article/Blog | [GitHub Copilot browser use en public preview: probar tu web app desde el navegador](https://www.linkedin.com/feed/update/urn:li:activity:7531368573349556224/) | LinkedIn | LinkedIn al 2026-11-29: 86 impresiones, 26 miembros alcanzados, 1 reacción, 11 vistas de video (7 s promedio) |
 | 2026-11-26 | Article/Blog | [Autopilot en Microsoft Copilot (Frontier): agente personal en la nube con identidad y memoria propias](https://www.linkedin.com/posts/eberdperez_microsoft365copilot-aiagents-futureofwork-share-7531738672795381760-J2ri/) | LinkedIn | LinkedIn al 2026-11-29: 115 impresiones, 45 miembros alcanzados, 1 reacción, 1 clic |
 | 2026-11-27 | Article/Blog | [Office in Copilot en GA: Word, Excel y PowerPoint dentro de la app de Copilot](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532075975682170882/) | LinkedIn | LinkedIn al 2026-11-29: 90 impresiones, 56 miembros alcanzados, 4 reacciones, 39 vistas de video (40 s promedio) |
+| 2026-11-30 | Article/Blog | [Presupuesto por agente en Copilot Studio: spending policies de Agent 365 cost management](https://www.linkedin.com/feed/update/urn:li:ugcPost:7533164759005917185/) | LinkedIn | **pending** |
+| 2026-12-01 | Article/Blog | [Copilot Workspaces: la evolución de Copilot Notebooks, en Frontier y en diciembre para todos](https://www.linkedin.com/feed/update/urn:li:share:7533525379865776129/) | LinkedIn | **pending** |
+| 2026-12-03 | Article/Blog | [Copilot sin una suscripción de Microsoft 365: desde el 1 de diciembre](https://www.linkedin.com/feed/update/urn:li:activity:7534376654455037952/) | LinkedIn | **pending** |
+| 2026-12-04 | Article/Blog | [Microsoft Entra High Assurance (preview): Verified ID + Face Check para alta, acceso sensible y recuperación de cuenta](https://www.linkedin.com/feed/update/urn:li:activity:7534750725889748992/) | LinkedIn | **pending** |
+| 2026-12-04 | Article/Blog | [HTML list views en Copilot en SharePoint: listas convertidas en dashboards HTML en vivo](https://www.linkedin.com/feed/update/urn:li:activity:7534751065167273984/) | LinkedIn | **pending** |
 | 2026-11-30 | Online Support | [Recommended way to inventory Copilot Studio and Foundry agents programmatically](https://learn.microsoft.com/en-us/answers/questions/6087022/recommended-way-to-inventory-copilot-studio-and-fo#answer-13070766) | Microsoft Q&A | **pending** |
 | 2026-11-30 | Online Support | [Foundry Agent Service tools in UAE North (web search, Web IQ y DPA)](https://learn.microsoft.com/en-us/answers/questions/6085786/foundry-agent-service-tools-in-uae-north#answer-13070769) | Microsoft Q&A | **pending** |
 | 2026-12-02 | Online Support | [Foundry conversations return 404 after ~60 days (retención de conversaciones)](https://learn.microsoft.com/en-us/answers/questions/6067226/foundry-conversations-return-404-after-60-days-eve#answer-13074491) | Microsoft Q&A | **pending** |
@@ -69,6 +74,7 @@ Tracker público de contribuciones comunitarias hacia Microsoft MVP
 | 2026-12-02 | Product Feedback / Open Source | [Azure-Samples/simple-foundry-hosted-agent-python-aigateway #40: PUT on the default AI gateway workspace](https://github.com/Azure-Samples/simple-foundry-hosted-agent-python-aigateway/issues/40#issuecomment-7357591425) | GitHub | **pending** |
 | 2026-12-02 | Product Feedback / Open Source | [Azure/bicep-registry-modules #7663: PIM SubjectNotFound with a group principal](https://github.com/Azure/bicep-registry-modules/issues/7663#issuecomment-7357592073) | GitHub | **pending** |
 | 2026-12-02 | Open Source / Sample Code | [Azure/azclips PR #1543: [Identity] Validate resource restriction values in CLI and PowerShell](https://github.com/Azure/azclips/pull/1543) | GitHub | **pending** |
+| 2026-12-04 | Online Support | [Microsoft Copilot Studio – Licensing & Requirements (tenant pack vs user license, publicar en SharePoint)](https://learn.microsoft.com/en-us/answers/questions/6090436/microsoft-copilot-studio-licensing-requirements#answer-13078147) | Microsoft Q&A | **pending** |
 
 ## Repo
 
