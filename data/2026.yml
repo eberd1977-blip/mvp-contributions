@@ -524,3 +524,33 @@
   role: Answerer
   impact: "Aclaré que hace falta el tenant pack de Copilot Credits + Copilot Studio User License (gratis) para el maker, que el trial no permite publicar, que los usuarios finales no necesitan licencia y cómo desplegar en SharePoint."
   status: published
+- date: '2026-12-05'
+  type: Open Source / Sample Code
+  title: "MicrosoftDocs/m365copilot-docs PR #154: Fix the Work IQ application ID in the A2A quickstart (issue #134)"
+  area: Microsoft 365 Copilot / Work IQ (documentation)
+  language: English
+  url: "https://github.com/MicrosoftDocs/m365copilot-docs/pull/154"
+  metric: "Abierto al 2026-12-05. CLA firmado; revisión pendiente."
+  role: Contributor
+  impact: "PR de documentación en Learn (parte del issue #134): corrige el application ID de Work IQ en la nota del quickstart de A2A (dcc1f02-... → fdcc1f02-...), que no coincidía con el comando de Azure CLI de la misma página ni con work-iq-samples."
+  status: published
+- date: '2026-12-05'
+  type: Open Source / Sample Code
+  title: "MicrosoftDocs/azure-docs PR #128963: Follow up on the auditAction docs and fix the MFA tutorial"
+  area: Azure Policy (effects, documentation)
+  language: English
+  url: "https://github.com/MicrosoftDocs/azure-docs/pull/128963"
+  metric: "Abierto al 2026-12-05. CLA firmado; revisión pendiente (label do-not-merge hasta la revisión de contenido)."
+  role: Contributor
+  impact: "PR de seguimiento de #128961: agrega auditAction a efectos intercambiables, a la definición de policy rule y a evaluate-impact, y corrige el tutorial de MFA (paso 5 en lugar de 4 y la query ahora cubre también el built-in de delete)."
+  status: published
+- date: '2026-12-05'
+  type: Open Source / Sample Code
+  title: "MicrosoftDocs/power-platform PR #2917: Use Copilot Credits instead of messages in PAYG, licensing FAQ and SAP templates"
+  area: Copilot Studio / Power Platform (licensing, documentation)
+  language: English
+  url: "https://github.com/MicrosoftDocs/power-platform/pull/2917"
+  metric: "Abierto al 2026-12-05. CLA firmado; revisión pendiente."
+  role: Contributor
+  impact: "PR de documentación en Learn: reemplaza 'messages' por Copilot Credits (vigente desde el 1/9/2025) en pay-as-you-go, el FAQ de licencias y las plantillas SAP, y corrige el enlace de Integration assistant que apuntaba a la licencia legacy de Power Virtual Agents."
+  status: published
