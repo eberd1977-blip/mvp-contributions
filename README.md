@@ -12,12 +12,12 @@ Tracker público de contribuciones comunitarias hacia Microsoft MVP
 
 ## 2026
 
-53 entradas publicadas:
+56 entradas publicadas:
 
 - 22 Article/Blog
 - 22 Online Support
 - 1 Open Source Project
-- 5 Open Source / Sample Code
+- 8 Open Source / Sample Code
 - 3 Product Feedback / Open Source
 
 | Fecha | Tipo | Título | Plataforma | Métrica |
@@ -75,6 +75,9 @@ Tracker público de contribuciones comunitarias hacia Microsoft MVP
 | 2026-12-02 | Product Feedback / Open Source | [Azure/bicep-registry-modules #7663: PIM SubjectNotFound with a group principal](https://github.com/Azure/bicep-registry-modules/issues/7663#issuecomment-7357592073) | GitHub | **pending** |
 | 2026-12-02 | Open Source / Sample Code | [Azure/azclips PR #1543: [Identity] Validate resource restriction values in CLI and PowerShell](https://github.com/Azure/azclips/pull/1543) | GitHub | Abierto al 2026-12-05. Revisión pendiente (REVIEW_REQUIRED). Comentarios de Copilot; sin aprobación humana. |
 | 2026-12-04 | Online Support | [Microsoft Copilot Studio – Licensing & Requirements (tenant pack vs user license, publicar en SharePoint)](https://learn.microsoft.com/en-us/answers/questions/6090436/microsoft-copilot-studio-licensing-requirements#answer-13078147) | Microsoft Q&A | **pending** |
+| 2026-12-05 | Open Source / Sample Code | [MicrosoftDocs/m365copilot-docs PR #154: Fix the Work IQ application ID in the A2A quickstart (issue #134)](https://github.com/MicrosoftDocs/m365copilot-docs/pull/154) | GitHub | Abierto al 2026-12-05. CLA firmado; revisión pendiente. |
+| 2026-12-05 | Open Source / Sample Code | [MicrosoftDocs/azure-docs PR #128963: Follow up on the auditAction docs and fix the MFA tutorial](https://github.com/MicrosoftDocs/azure-docs/pull/128963) | GitHub | Abierto al 2026-12-05. CLA firmado; revisión pendiente (label do-not-merge hasta la revisión de contenido). |
+| 2026-12-05 | Open Source / Sample Code | [MicrosoftDocs/power-platform PR #2917: Use Copilot Credits instead of messages in PAYG, licensing FAQ and SAP templates](https://github.com/MicrosoftDocs/power-platform/pull/2917) | GitHub | Abierto al 2026-12-05. CLA firmado; revisión pendiente. |
 
 ## Repo
 
