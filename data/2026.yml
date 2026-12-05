@@ -294,9 +294,9 @@
   area: Azure infrastructure / Terraform (rg-devops-iac)
   language: English
   url: "https://github.com/Azure-Samples/azuresandbox/pull/1106"
-  metric: ""
+  metric: "Cerrado sin fusionar el 2026-11-30 por doherty100. Sin revisión formal."
   role: Contributor
-  impact: "PR en Azure-Samples/azuresandbox (fix #1084): agrega validación de las claves obligatorias project y environment en var.tags de rg-devops-iac."
+  impact: "PR en Azure-Samples/azuresandbox (fix #1084): agrega validación de las claves obligatorias project y environment en var.tags de rg-devops-iac. Cerrado sin fusionar el 2026-11-30 por doherty100; no hubo review formal."
   status: published
 - date: '2026-11-25'
   type: Open Source / Sample Code
@@ -304,9 +304,9 @@
   area: Azure Database for MySQL / Terraform (Entra ID)
   language: English
   url: "https://github.com/Azure-Samples/azuresandbox/pull/1107"
-  metric: ""
+  metric: "Cerrado sin fusionar el 2026-11-30 por doherty100. Sin revisión formal."
   role: Contributor
-  impact: "PR en Azure-Samples/azuresandbox (issue #1072): habilita autenticación Microsoft Entra-only (aad_auth_only = ON) en modules/mysql con UAMI, grp-sql-admins-* y documentación de prerequisitos."
+  impact: "PR en Azure-Samples/azuresandbox (issue #1072): habilita autenticación Microsoft Entra-only (aad_auth_only = ON) en modules/mysql con UAMI, grp-sql-admins-* y documentación de prerequisitos. Cerrado sin fusionar el 2026-11-30 por doherty100; no hubo review formal."
   status: published
 - date: '2026-11-25'
   type: Product Feedback / Open Source
@@ -470,9 +470,9 @@
   area: Azure Policy (effects, documentation)
   language: English
   url: "https://github.com/MicrosoftDocs/azure-docs/pull/128961"
-  metric: ""
+  metric: "Fusionado el 2026-12-04. Publicado en Learn: https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-deny-action#auditaction"
   role: Contributor
-  impact: "PR de documentación en Learn (issue Azure/azure-policy #1622): agrega auditAction a la lista de efectos y una sección AuditAction en effect-deny-action.md, basada en el built-in de MFA y el tutorial oficial. Comentario en el issue: https://github.com/Azure/azure-policy/issues/1622#issuecomment-7357581273"
+  impact: "PR de documentación en Learn (issue Azure/azure-policy #1622): agrega auditAction a la lista de efectos y una sección AuditAction en effect-deny-action.md, basada en el built-in de MFA y el tutorial oficial. Microsoft lo fusionó el 2026-12-04 (Courtney Wales) y el texto ya está en https://learn.microsoft.com/en-us/azure/governance/policy/concepts/effect-deny-action#auditaction. Comentario en el issue: https://github.com/Azure/azure-policy/issues/1622#issuecomment-7357581273"
   status: published
 - date: '2026-12-02'
   type: Open Source / Sample Code
@@ -480,9 +480,9 @@
   area: Azure API Management / AI Gateway (MCP server security)
   language: English
   url: "https://github.com/Azure-Samples/AI-Gateway/pull/415"
-  metric: ""
+  metric: "Abierto al 2026-12-05. Revisión pendiente (REVIEW_REQUIRED); sin reviews."
   role: Contributor
-  impact: "PR en Azure-Samples/AI-Gateway (fix #412): corrige un XSS reflejado en /auth/callback escapando el parámetro error con html.escape."
+  impact: "PR en Azure-Samples/AI-Gateway (fix #412): corrige un XSS reflejado en /auth/callback escapando el parámetro error con html.escape. Sigue abierto, sin reviews ni aprobación al 2026-12-05."
   status: published
 - date: '2026-12-02'
   type: Product Feedback / Open Source
@@ -510,9 +510,9 @@
   area: Managed Identities / Azure CLI and PowerShell (azclips)
   language: English
   url: "https://github.com/Azure/azclips/pull/1543"
-  metric: ""
+  metric: "Abierto al 2026-12-05. Revisión pendiente (REVIEW_REQUIRED). Comentarios de Copilot; sin aprobación humana."
   role: Contributor
-  impact: "PR en Azure/azclips (fix #1520): nuevo ResourceRestrictionValidator para --resource-restriction y -ResourceRestriction, mensajes claros para JSON inválido y tests actualizados."
+  impact: "PR en Azure/azclips (fix #1520): nuevo ResourceRestrictionValidator para --resource-restriction y -ResourceRestriction, mensajes claros para JSON inválido y tests actualizados. Sigue abierto al 2026-12-05: REVIEW_REQUIRED, comentarios de Copilot con cambios sugeridos, sin aprobación humana."
   status: published
 - date: '2026-12-04'
   type: Online Support
