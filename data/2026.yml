@@ -264,7 +264,7 @@
   area: Copilot Studio / Microsoft 365 agents
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7530642364302942208/"
-  metric: "LinkedIn al 2026-11-29: 97 impresiones, 30 miembros alcanzados, 1 reacción, 1 repost, 28 vistas de video (15 s promedio), 1 clic"
+  metric: "LinkedIn al 2026-12-06: 107 impresiones, 31 miembros alcanzados, 1 reacciones, 0 comentarios, 1 reposts, 32 vistas de video (14 s promedio)"
   role: Author
   impact: "Post comunitario con video: qué es nuevo (identidad M365 para agentes propios, 100 Copilot Credits/agente/mes + uso) vs. qué no; fechas de preview en Frontier (Autopilot 24/11, Copilot Studio 1/12, Foundry sin fecha) y link a sesión oficial de Ignite."
   status: published
@@ -344,7 +344,7 @@
   area: Microsoft Foundry / Azure AI Speech
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7531022051072196608/"
-  metric: "LinkedIn al 2026-11-29: 213 impresiones, 62 miembros alcanzados, 6 reacciones, 1 comentario, 1 repost, 54 vistas de video (16 s promedio), 5 clics"
+  metric: "LinkedIn al 2026-12-06: 254 impresiones, 65 miembros alcanzados, 6 reacciones, 1 comentarios, 1 reposts, 62 vistas de video (14 s promedio)"
   role: Author
   impact: "Post comunitario con video de demo del traductor open source (MIT) con Azure AI Speech y GPT Realtime Translate de Foundry."
   status: published
@@ -354,7 +354,7 @@
   area: GitHub Copilot
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7531368573349556224/"
-  metric: "LinkedIn al 2026-11-29: 86 impresiones, 26 miembros alcanzados, 1 reacción, 11 vistas de video (7 s promedio)"
+  metric: "LinkedIn al 2026-12-06: 110 impresiones, 26 miembros alcanzados, 1 reacciones, 0 comentarios, 0 reposts, 13 vistas de video (9 s promedio)"
   role: Author
   impact: "Post comunitario con video sobre browser use de GitHub Copilot en public preview: probar la app, completar formularios y traer datos en el navegador, desde CLI, la app, VS Code y JetBrains."
   status: published
@@ -374,7 +374,7 @@
   area: Microsoft Copilot / Microsoft 365
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532075975682170882/"
-  metric: "LinkedIn al 2026-11-29: 90 impresiones, 56 miembros alcanzados, 4 reacciones, 39 vistas de video (40 s promedio)"
+  metric: "LinkedIn al 2026-12-06: 142 impresiones, 74 miembros alcanzados, 4 reacciones, 0 comentarios, 0 reposts, 59 vistas de video (28 s promedio)"
   role: Author
   impact: "Post comunitario con video sobre coautoría de documentos de Office dentro de Copilot."
   status: published
@@ -384,7 +384,7 @@
   area: Copilot Studio / Agent 365 cost management
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533164759005917185/"
-  metric: ""
+  metric: "LinkedIn al 2026-12-06: 57 impresiones, 34 miembros alcanzados, 2 reacciones, 0 comentarios, 1 reposts, 27 vistas de video (1 min 11 s promedio)"
   role: Author
   impact: "Post comunitario con video sobre spending policies (public preview): presupuesto, alertas y prepago o pay-as-you-go por agente o entorno."
   status: published
@@ -394,7 +394,7 @@
   area: Microsoft Copilot / Microsoft 365
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:share:7533525379865776129/"
-  metric: ""
+  metric: "LinkedIn al 2026-12-06: 81 impresiones, 42 miembros alcanzados, 1 reacciones, 0 comentarios, 0 reposts"
   role: Author
   impact: "Post comunitario con captura sobre el espacio compartido de equipo en Copilot."
   status: published
@@ -404,7 +404,7 @@
   area: Microsoft Copilot / licenciamiento
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7534376654455037952/"
-  metric: ""
+  metric: "LinkedIn al 2026-12-06: 100 impresiones, 53 miembros alcanzados, 3 reacciones, 0 comentarios, 0 reposts, 48 vistas de video (52 s promedio)"
   role: Author
   impact: "Post comunitario con video sobre la compra de Copilot sin Microsoft 365, una duda frecuente en propuestas."
   status: published
@@ -414,7 +414,7 @@
   area: Microsoft Entra / Identity security
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7534750725889748992/"
-  metric: ""
+  metric: "LinkedIn al 2026-12-06: 69 impresiones, 39 miembros alcanzados, 1 reacciones, 0 comentarios, 0 reposts"
   role: Author
   impact: "Post comunitario con captura oficial sobre High Assurance (preview): Verified ID con un documento y Face Check con prueba de vida, para el alta, el acceso a apps o reuniones sensibles y la recuperación de cuenta."
   status: published
@@ -424,7 +424,7 @@
   area: Microsoft 365 Copilot / SharePoint
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7534751065167273984/"
-  metric: ""
+  metric: "LinkedIn al 2026-12-06: 32 impresiones, 14 miembros alcanzados, 0 reacciones, 0 comentarios, 0 reposts, 11 vistas de video (9 s promedio)"
   role: Author
   impact: "Post comunitario con video sobre HTML list views: Copilot convierte una lista o biblioteca de SharePoint en un dashboard HTML en vivo, guardado como una vista más de la lista."
   status: published
@@ -553,4 +553,104 @@
   metric: "Abierto al 2026-12-05. CLA firmado; revisión pendiente."
   role: Contributor
   impact: "PR de documentación en Learn: reemplaza 'messages' por Copilot Credits (vigente desde el 1/9/2025) en pay-as-you-go, el FAQ de licencias y las plantillas SAP, y corrige el enlace de Integration assistant que apuntaba a la licencia legacy de Power Virtual Agents."
+  status: published
+- date: '2026-12-07'
+  type: Online Support
+  title: "Microsoft Q&A: Is this Copilot Studio architecture supported for users without a Copilot licence"
+  area: Copilot Studio (licenciamiento Copilot Credits, Azure AI Search, arquitectura)
+  language: English
+  url: "https://learn.microsoft.com/en-us/answers/questions/6094258/is-this-copilot-studio-architecture-supported-for#answer-13081738"
+  metric: pending
+  role: Answerer
+  impact: "Confirma que la arquitectura está soportada para usuarios con Copilot Chat, explica el consumo de Copilot Credits y los costos de Azure aparte, y sugiere alternativas más simples (SharePoint o Azure SQL como conocimiento en tiempo real, en preview)."
+  status: published
+- date: '2026-12-07'
+  type: Online Support
+  title: "Microsoft Q&A: Clarification required, Copilot Chat Basic licensing for skills in Agent Builder"
+  area: Microsoft 365 Copilot / Agent Builder (skills, licenciamiento)
+  language: English
+  url: "https://learn.microsoft.com/en-us/answers/questions/6094129/clarification-required-copilot-chat-basic-licensin#answer-13081739"
+  metric: pending
+  role: Answerer
+  impact: "Distingue las skills en Copilot Chat (requieren Premium) de las skills dentro de un agente de Agent Builder (no requieren el add-on según la doc), y detalla qué capacidades del agente dependen de la licencia."
+  status: published
+- date: '2026-12-09'
+  type: linkedin-post
+  title: "auditAction, ahora en Learn (Azure Policy)"
+  area: Azure Policy
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:activity:7536447137472024576/"
+  metric: ""
+  role: Author
+  impact: "Post comunitario con video sobre el efecto auditAction de Azure Policy, ya documentado en Learn tras el PR de Eber. Publicado el 2026-12-09 a las 12:10 hora de Argentina."
+  status: published
+- date: '2026-12-09'
+  type: Online Support
+  title: "Microsoft Q&A: whisper 001 retirement date conflict (Learn 2026-12-15 vs portal/Models API 2027-02-26)"
+  area: Azure OpenAI in Foundry Models (model lifecycle, retirements)
+  language: English
+  url: "https://learn.microsoft.com/en-us/answers/questions/6096500/whisper-001-retirement-date-conflict-learn-docs-sa#answer-13085047"
+  metric: pending
+  role: Answerer
+  impact: "Recomienda planificar para la fecha más temprana (410 Gone al retirarse), verificar el aviso de Service Health de la suscripción y la Models API de management plane (lifecycleStatus/deprecation.inference), probar un reemplazo y pedir confirmación por soporte."
+  status: published
+- date: '2026-12-09'
+  type: Online Support
+  title: "Microsoft Q&A: Agent Credit Usage exceeded the monthly limit by nearly 2x"
+  area: Copilot Studio (Copilot Credits, overage enforcement, límites mensuales por agente)
+  language: English
+  url: "https://learn.microsoft.com/en-us/answers/questions/6093872/agent-credit-usage-exceeded-the-monthly-limit-by-n#answer-13085049"
+  metric: pending
+  role: Answerer
+  impact: "Explica que la capacidad prepaga se bloquea recién al 125%, que pay-as-you-go no bloquea y que el único corte duro es el límite mensual por agente en el admin center; indica dónde revisar el consumo, el reset mensual y cómo pedir revisión de facturación."
+  status: published
+- date: '2026-12-09'
+  type: Open Source / Sample Code
+  title: "Use Az PowerShell to provision the API Management Data Plane service principal"
+  area: Azure API Management / Microsoft Entra ID
+  language: English
+  url: "https://github.com/MicrosoftDocs/azure-docs/pull/128969"
+  metric: "PR abierto el 2026-12-09"
+  role: Contributor
+  impact: "PR a Learn: reemplaza el módulo AzureAD deprecado por Az PowerShell (Connect-AzAccount, New-AzADServicePrincipal) en el paso 1 de credential manager con acceso delegado."
+  status: published
+- date: '2026-12-09'
+  type: Open Source / Sample Code
+  title: "Use Copilot Credits as the agent unit in pay-as-you-go usage and billing"
+  area: Copilot Studio / Power Platform (pay-as-you-go, Copilot Credits)
+  language: English
+  url: "https://github.com/MicrosoftDocs/power-platform/pull/2918"
+  metric: "PR abierto el 2026-12-09"
+  role: Contributor
+  impact: "PR a Learn: actualiza la unidad de los meters de agentes de messages a Copilot Credits en View usage and billing, alineado con el cambio del 1/9/2025."
+  status: published
+- date: '2026-12-09'
+  type: Open Source / Sample Code
+  title: "Use Microsoft Graph PowerShell in the auto-claim license scripts"
+  area: Power Platform / Microsoft Entra ID (licencias, Microsoft Graph PowerShell)
+  language: English
+  url: "https://github.com/MicrosoftDocs/power-platform/pull/2919"
+  metric: "PR abierto el 2026-12-09"
+  role: Contributor
+  impact: "PR a Learn: migra los scripts de auto-claim de Power Apps y Power Automate del módulo AzureAD deprecado a Microsoft Graph PowerShell."
+  status: published
+- date: '2026-12-10'
+  type: linkedin-post
+  title: "El nodo Agent de los workflows de Copilot Studio devuelve archivos"
+  area: Copilot Studio (workflows, nodo Agent)
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:activity:7536809260773548032/"
+  metric: ""
+  role: Author
+  impact: "Post comunitario con captura sobre el nodo Agent de los workflows de Copilot Studio, que ahora puede devolver archivos (Word, Excel, PowerPoint, PDF, CSV). Publicado el 2026-12-10 a las 12:09 hora de Argentina."
+  status: published
+- date: '2026-12-11'
+  type: linkedin-post
+  title: "El nodo Code (Python) de los workflows de Copilot Studio (preview)"
+  area: Copilot Studio (workflows, nodo Code)
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:activity:7537172037664993280/"
+  metric: ""
+  role: Author
+  impact: "Post comunitario con video sobre el nodo Code (preview) de los workflows de Copilot Studio, que corre Python 3.12 en un sandbox aislado. Publicado el 2026-12-11 a las 12:15 hora de Argentina."
   status: published
