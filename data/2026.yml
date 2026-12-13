@@ -384,7 +384,7 @@
   area: Copilot Studio / Agent 365 cost management
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533164759005917185/"
-  metric: "LinkedIn al 2026-12-06: 57 impresiones, 34 miembros alcanzados, 2 reacciones, 0 comentarios, 1 reposts, 27 vistas de video (1 min 11 s promedio)"
+  metric: "LinkedIn al 2026-12-13: 63 impresiones, 2 reacciones, 0 comentarios, 1 reposts, 28 vistas de video (1 min 9 s promedio)"
   role: Author
   impact: "Post comunitario con video sobre spending policies (public preview): presupuesto, alertas y prepago o pay-as-you-go por agente o entorno."
   status: published
@@ -394,7 +394,7 @@
   area: Microsoft Copilot / Microsoft 365
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:share:7533525379865776129/"
-  metric: "LinkedIn al 2026-12-06: 81 impresiones, 42 miembros alcanzados, 1 reacciones, 0 comentarios, 0 reposts"
+  metric: "LinkedIn al 2026-12-13: 93 impresiones, 1 reacciones, 0 comentarios, 0 reposts"
   role: Author
   impact: "Post comunitario con captura sobre el espacio compartido de equipo en Copilot."
   status: published
@@ -404,7 +404,7 @@
   area: Microsoft Copilot / licenciamiento
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7534376654455037952/"
-  metric: "LinkedIn al 2026-12-06: 100 impresiones, 53 miembros alcanzados, 3 reacciones, 0 comentarios, 0 reposts, 48 vistas de video (52 s promedio)"
+  metric: "LinkedIn al 2026-12-13: 111 impresiones, 3 reacciones, 0 comentarios, 0 reposts, 50 vistas de video (50 s promedio)"
   role: Author
   impact: "Post comunitario con video sobre la compra de Copilot sin Microsoft 365, una duda frecuente en propuestas."
   status: published
@@ -414,7 +414,7 @@
   area: Microsoft Entra / Identity security
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7534750725889748992/"
-  metric: "LinkedIn al 2026-12-06: 69 impresiones, 39 miembros alcanzados, 1 reacciones, 0 comentarios, 0 reposts"
+  metric: "LinkedIn al 2026-12-13: 105 impresiones, 1 reacciones, 1 comentarios, 0 reposts"
   role: Author
   impact: "Post comunitario con captura oficial sobre High Assurance (preview): Verified ID con un documento y Face Check con prueba de vida, para el alta, el acceso a apps o reuniones sensibles y la recuperación de cuenta."
   status: published
@@ -424,7 +424,7 @@
   area: Microsoft 365 Copilot / SharePoint
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7534751065167273984/"
-  metric: "LinkedIn al 2026-12-06: 32 impresiones, 14 miembros alcanzados, 0 reacciones, 0 comentarios, 0 reposts, 11 vistas de video (9 s promedio)"
+  metric: "LinkedIn al 2026-12-13: 54 impresiones, 0 reacciones, 0 comentarios, 0 reposts, 13 vistas de video (8 s promedio)"
   role: Author
   impact: "Post comunitario con video sobre HTML list views: Copilot convierte una lista o biblioteca de SharePoint en un dashboard HTML en vivo, guardado como una vista más de la lista."
   status: published
@@ -580,7 +580,7 @@
   area: Azure Policy
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7536447137472024576/"
-  metric: ""
+  metric: "LinkedIn al 2026-12-13: 60 impresiones, 2 reacciones, 0 comentarios, 0 reposts, 21 vistas de video (17 s promedio)"
   role: Author
   impact: "Post comunitario con video sobre el efecto auditAction de Azure Policy, ya documentado en Learn tras el PR de Eber. Publicado el 2026-12-09 a las 12:10 hora de Argentina."
   status: published
@@ -640,7 +640,7 @@
   area: Copilot Studio (workflows, nodo Agent)
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7536809260773548032/"
-  metric: ""
+  metric: "LinkedIn al 2026-12-13: 133 impresiones, 1 reacciones, 0 comentarios, 0 reposts"
   role: Author
   impact: "Post comunitario con captura sobre el nodo Agent de los workflows de Copilot Studio, que ahora puede devolver archivos (Word, Excel, PowerPoint, PDF, CSV). Publicado el 2026-12-10 a las 12:09 hora de Argentina."
   status: published
@@ -650,7 +650,7 @@
   area: Copilot Studio (workflows, nodo Code)
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7537172037664993280/"
-  metric: ""
+  metric: "LinkedIn al 2026-12-13: 92 impresiones, 2 reacciones, 0 comentarios, 0 reposts, 31 vistas de video (30 s promedio)"
   role: Author
   impact: "Post comunitario con video sobre el nodo Code (preview) de los workflows de Copilot Studio, que corre Python 3.12 en un sandbox aislado. Publicado el 2026-12-11 a las 12:15 hora de Argentina."
   status: published
