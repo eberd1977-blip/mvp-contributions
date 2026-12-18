@@ -654,3 +654,94 @@
   role: Author
   impact: "Post comunitario con video sobre el nodo Code (preview) de los workflows de Copilot Studio, que corre Python 3.12 en un sandbox aislado. Publicado el 2026-12-11 a las 12:15 hora de Argentina."
   status: published
+- date: '2026-12-14'
+  type: linkedin-post
+  title: "Memoria en Copilot Studio, en disponibilidad general"
+  area: Copilot Studio
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:activity:7538260474027663361/"
+  metric: ""
+  role: Author
+  impact: "Post comunitario con video sobre la memoria de los agentes con el Microsoft Copilot harness en Copilot Studio. Publicado el 2026-12-14 a las 12:16 hora de Argentina."
+  status: published
+- date: '2026-12-15'
+  type: linkedin-post
+  title: "MCP apps en Copilot Studio (preview)"
+  area: Copilot Studio (MCP apps)
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:activity:7538620453171585024/"
+  metric: ""
+  role: Author
+  impact: "Post comunitario con captura sobre MCP apps (preview) en Copilot Studio: los agentes muestran interfaces interactivas de servidores MCP adentro del chat de Microsoft Copilot. Publicado el 2026-12-15 a las 12:06 hora de Argentina."
+  status: published
+- date: '2026-12-15'
+  type: linkedin-post
+  title: "Badge Claude Academy: Deploying Claude Enterprise with confidence"
+  area: Credenciales (Claude Academy)
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:share:7538737523544678400/"
+  metric: ""
+  role: Author
+  impact: "Post personal con el badge de Claude Academy (Anthropic) sobre despliegue empresarial de Claude. Publicado el 2026-12-15 cerca de las 19:52 hora de Argentina, a pedido de Eber."
+  status: published
+- date: '2026-12-16'
+  type: linkedin-post
+  title: "Registro de plugins de Microsoft en disponibilidad general en Word y Excel"
+  area: Microsoft 365 Copilot (plugins)
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538963008501374976/"
+  metric: ""
+  role: Author
+  impact: "Post comunitario con video animado sobre el registro de plugins de Microsoft, en disponibilidad general en Word y Excel: los mismos plugins de la app de Copilot y de Cowork disponibles en el archivo donde ya se trabaja. Publicado el 2026-12-16 a las 12:09 hora de Argentina."
+  status: published
+- date: '2026-12-16'
+  type: Open Source / Sample Code
+  title: "Use Az PowerShell cmdlets in the cloud consistency article"
+  area: Azure Resource Manager (ARM templates, Azure Stack Hub)
+  language: English
+  url: "https://github.com/MicrosoftDocs/azure-docs/pull/128987"
+  metric: "PR abierto el 2026-12-16"
+  role: Contributor
+  impact: "Reemplaza los cmdlets AzureRM (retirado el 29/2/2024) por los de Az en Reuse templates across clouds."
+  status: published
+- date: '2026-12-16'
+  type: Open Source / Sample Code
+  title: "Fix typos and use the Microsoft Entra ID name"
+  area: Network security perimeter, Azure Policy, ARM relocation
+  language: English
+  url: "https://github.com/MicrosoftDocs/azure-docs/pull/128988"
+  metric: "PR abierto el 2026-12-16"
+  role: Contributor
+  impact: "Cambia Azure Active Directory por Microsoft Entra ID en los logs de diagnóstico de network security perimeter y corrige dos typos."
+  status: published
+- date: '2026-12-16'
+  type: Open Source / Sample Code
+  title: "Use --json-auth instead of the deprecated --sdk-auth in AGIC articles"
+  area: Application Gateway Ingress Controller (AKS)
+  language: English
+  url: "https://github.com/MicrosoftDocs/azure-docs/pull/128989"
+  metric: "PR abierto el 2026-12-16"
+  role: Contributor
+  impact: "Reemplaza la opción deprecada --sdk-auth de az ad sp create-for-rbac por --json-auth en tres artículos de AGIC."
+  status: published
+- date: '2026-12-17'
+  type: linkedin-post
+  title: "Inyección de prompt: qué es y qué protege a un agente de Copilot Studio"
+  area: Copilot Studio (seguridad)
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:share:7539344543008075776/"
+  metric: ""
+  role: Author
+  impact: "Post personal con imagen sobre la inyección de prompt directa e indirecta y las capas de protección de los agentes de Copilot Studio. Publicado el 2026-12-17 cerca de las 12:03 hora de Argentina, aprobado por Eber el 16/12."
+  status: published
+
+- date: '2026-12-18'
+  type: linkedin-post
+  title: "GPT-6.3 Astra llega a Microsoft Copilot (multi-modelo, Work IQ y gobierno IT)"
+  area: Microsoft Copilot & Copilot Studio
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:activity:7539696488939958272/"
+  metric: ""
+  role: Author
+  impact: "Post con video animado (17 s, estilo claro Microsoft) sobre la llegada de OpenAI GPT-6.3 Astra a Microsoft Copilot, Copilot Studio (GA) y Work IQ. Publicado el 2026-12-18 cerca de las 11:22 hora de Argentina, aprobado por Eber."
+  status: published

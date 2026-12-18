@@ -12,12 +12,12 @@ Tracker público de contribuciones comunitarias hacia Microsoft MVP
 
 ## 2026
 
-56 entradas publicadas:
+75 entradas publicadas:
 
-- 22 Article/Blog
-- 22 Online Support
+- 31 Article/Blog
+- 26 Online Support
 - 1 Open Source Project
-- 8 Open Source / Sample Code
+- 14 Open Source / Sample Code
 - 3 Product Feedback / Open Source
 
 | Fecha | Tipo | Título | Plataforma | Métrica |
@@ -48,7 +48,7 @@ Tracker público de contribuciones comunitarias hacia Microsoft MVP
 | 2026-11-18 | Open Source Project | [Traductor de voz para reuniones español-inglés (v4) - repo público + post LinkedIn](https://github.com/eberd1977-blip/traductor-de-voz-para-reuniones-espanol-ingles) | GitHub | **pending** |
 | 2026-11-19 | Article/Blog | [Copilot Code en Microsoft 365 Copilot: apps, dashboards y widgets con lenguaje natural (Ignite 2026)](https://www.linkedin.com/feed/update/urn:li:activity:7529166269980303360/) | LinkedIn | LinkedIn al 2026-11-29: 98 impresiones, 2 reacciones |
 | 2026-11-20 | Online Support | [Azure vWAN hub connection pricing (cross-tenant hub virtual network connection)](https://learn.microsoft.com/en-us/answers/questions/6077272/azure-vwan-hub-connection-pricing#answer-13057501) | Microsoft Q&A | **pending** |
-| 2026-11-23 | Article/Blog | [Microsoft 365 Resources for Agents: tu agente con cuenta, casilla, calendario y OneDrive propios (Ignite 2026)](https://www.linkedin.com/feed/update/urn:li:activity:7530642364302942208/) | LinkedIn | LinkedIn al 2026-11-29: 97 impresiones, 30 miembros alcanzados, 1 reacción, 1 repost, 28 vistas de video (15 s promedio), 1 clic |
+| 2026-11-23 | Article/Blog | [Microsoft 365 Resources for Agents: tu agente con cuenta, casilla, calendario y OneDrive propios (Ignite 2026)](https://www.linkedin.com/feed/update/urn:li:activity:7530642364302942208/) | LinkedIn | LinkedIn al 2026-12-06: 107 impresiones, 31 miembros alcanzados, 1 reacciones, 0 comentarios, 1 reposts, 32 vistas de video (14 s promedio) |
 | 2026-11-23 | Online Support | [Azure OpenAI: Machine-readable output marking — Inquiry about current capabilities and regional support](https://learn.microsoft.com/en-us/answers/questions/6079807/azure-openai-machine-readable-output-marking-inqui#answer-13061071) | Microsoft Q&A | **pending** |
 | 2026-11-23 | Online Support | [Power Bi Pro to Fabric for Copilot use (F2 vs P1 para 6 usuarios Pro con gateway)](https://learn.microsoft.com/en-us/answers/questions/6076326/power-bi-pro-to-fabric-for-copilot-use#answer-13061077) | Microsoft Q&A | **pending** |
 | 2026-11-25 | Open Source / Sample Code | [Azure-Samples/azuresandbox PR #1106: rg-devops-iac: validate required project and environment tags](https://github.com/Azure-Samples/azuresandbox/pull/1106) | GitHub | Cerrado sin fusionar el 2026-11-30 por doherty100. Sin revisión formal. |
@@ -56,15 +56,15 @@ Tracker público de contribuciones comunitarias hacia Microsoft MVP
 | 2026-11-25 | Product Feedback / Open Source | [Azure/bicep-registry-modules #7566: Azure Files ACL configuration for FSLogix](https://github.com/Azure/bicep-registry-modules/issues/7566#issuecomment-7172030250) | GitHub | **pending** |
 | 2026-11-27 | Online Support | [Performance and token limit differences between Global and Sweden (GPT-5.1) deployments](https://learn.microsoft.com/en-us/answers/questions/6081001/performance-and-token-limit-differences-between-gl) | Microsoft Q&A | **pending** |
 | 2026-11-27 | Online Support | [Query on data security and confidentiality for Copilot Studio](https://learn.microsoft.com/en-us/answers/questions/6082253/query-on-data-security-and-confidentiality-for-cop) | Microsoft Q&A | **pending** |
-| 2026-11-24 | Article/Blog | [Traductor de voz para reuniones español-inglés con Azure AI Foundry: demo en video](https://www.linkedin.com/feed/update/urn:li:activity:7531022051072196608/) | LinkedIn | LinkedIn al 2026-11-29: 213 impresiones, 62 miembros alcanzados, 6 reacciones, 1 comentario, 1 repost, 54 vistas de video (16 s promedio), 5 clics |
-| 2026-11-25 | Article/Blog | [GitHub Copilot browser use en public preview: probar tu web app desde el navegador](https://www.linkedin.com/feed/update/urn:li:activity:7531368573349556224/) | LinkedIn | LinkedIn al 2026-11-29: 86 impresiones, 26 miembros alcanzados, 1 reacción, 11 vistas de video (7 s promedio) |
+| 2026-11-24 | Article/Blog | [Traductor de voz para reuniones español-inglés con Azure AI Foundry: demo en video](https://www.linkedin.com/feed/update/urn:li:activity:7531022051072196608/) | LinkedIn | LinkedIn al 2026-12-06: 254 impresiones, 65 miembros alcanzados, 6 reacciones, 1 comentarios, 1 reposts, 62 vistas de video (14 s promedio) |
+| 2026-11-25 | Article/Blog | [GitHub Copilot browser use en public preview: probar tu web app desde el navegador](https://www.linkedin.com/feed/update/urn:li:activity:7531368573349556224/) | LinkedIn | LinkedIn al 2026-12-06: 110 impresiones, 26 miembros alcanzados, 1 reacciones, 0 comentarios, 0 reposts, 13 vistas de video (9 s promedio) |
 | 2026-11-26 | Article/Blog | [Autopilot en Microsoft Copilot (Frontier): agente personal en la nube con identidad y memoria propias](https://www.linkedin.com/posts/eberdperez_microsoft365copilot-aiagents-futureofwork-share-7531738672795381760-J2ri/) | LinkedIn | LinkedIn al 2026-11-29: 115 impresiones, 45 miembros alcanzados, 1 reacción, 1 clic |
-| 2026-11-27 | Article/Blog | [Office in Copilot en GA: Word, Excel y PowerPoint dentro de la app de Copilot](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532075975682170882/) | LinkedIn | LinkedIn al 2026-11-29: 90 impresiones, 56 miembros alcanzados, 4 reacciones, 39 vistas de video (40 s promedio) |
-| 2026-11-30 | Article/Blog | [Presupuesto por agente en Copilot Studio: spending policies de Agent 365 cost management](https://www.linkedin.com/feed/update/urn:li:ugcPost:7533164759005917185/) | LinkedIn | **pending** |
-| 2026-12-01 | Article/Blog | [Copilot Workspaces: la evolución de Copilot Notebooks, en Frontier y en diciembre para todos](https://www.linkedin.com/feed/update/urn:li:share:7533525379865776129/) | LinkedIn | **pending** |
-| 2026-12-03 | Article/Blog | [Copilot sin una suscripción de Microsoft 365: desde el 1 de diciembre](https://www.linkedin.com/feed/update/urn:li:activity:7534376654455037952/) | LinkedIn | **pending** |
-| 2026-12-04 | Article/Blog | [Microsoft Entra High Assurance (preview): Verified ID + Face Check para alta, acceso sensible y recuperación de cuenta](https://www.linkedin.com/feed/update/urn:li:activity:7534750725889748992/) | LinkedIn | **pending** |
-| 2026-12-04 | Article/Blog | [HTML list views en Copilot en SharePoint: listas convertidas en dashboards HTML en vivo](https://www.linkedin.com/feed/update/urn:li:activity:7534751065167273984/) | LinkedIn | **pending** |
+| 2026-11-27 | Article/Blog | [Office in Copilot en GA: Word, Excel y PowerPoint dentro de la app de Copilot](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532075975682170882/) | LinkedIn | LinkedIn al 2026-12-06: 142 impresiones, 74 miembros alcanzados, 4 reacciones, 0 comentarios, 0 reposts, 59 vistas de video (28 s promedio) |
+| 2026-11-30 | Article/Blog | [Presupuesto por agente en Copilot Studio: spending policies de Agent 365 cost management](https://www.linkedin.com/feed/update/urn:li:ugcPost:7533164759005917185/) | LinkedIn | LinkedIn al 2026-12-13: 63 impresiones, 2 reacciones, 0 comentarios, 1 reposts, 28 vistas de video (1 min 9 s promedio) |
+| 2026-12-01 | Article/Blog | [Copilot Workspaces: la evolución de Copilot Notebooks, en Frontier y en diciembre para todos](https://www.linkedin.com/feed/update/urn:li:share:7533525379865776129/) | LinkedIn | LinkedIn al 2026-12-13: 93 impresiones, 1 reacciones, 0 comentarios, 0 reposts |
+| 2026-12-03 | Article/Blog | [Copilot sin una suscripción de Microsoft 365: desde el 1 de diciembre](https://www.linkedin.com/feed/update/urn:li:activity:7534376654455037952/) | LinkedIn | LinkedIn al 2026-12-13: 111 impresiones, 3 reacciones, 0 comentarios, 0 reposts, 50 vistas de video (50 s promedio) |
+| 2026-12-04 | Article/Blog | [Microsoft Entra High Assurance (preview): Verified ID + Face Check para alta, acceso sensible y recuperación de cuenta](https://www.linkedin.com/feed/update/urn:li:activity:7534750725889748992/) | LinkedIn | LinkedIn al 2026-12-13: 105 impresiones, 1 reacciones, 1 comentarios, 0 reposts |
+| 2026-12-04 | Article/Blog | [HTML list views en Copilot en SharePoint: listas convertidas en dashboards HTML en vivo](https://www.linkedin.com/feed/update/urn:li:activity:7534751065167273984/) | LinkedIn | LinkedIn al 2026-12-13: 54 impresiones, 0 reacciones, 0 comentarios, 0 reposts, 13 vistas de video (8 s promedio) |
 | 2026-11-30 | Online Support | [Recommended way to inventory Copilot Studio and Foundry agents programmatically](https://learn.microsoft.com/en-us/answers/questions/6087022/recommended-way-to-inventory-copilot-studio-and-fo#answer-13070766) | Microsoft Q&A | **pending** |
 | 2026-11-30 | Online Support | [Foundry Agent Service tools in UAE North (web search, Web IQ y DPA)](https://learn.microsoft.com/en-us/answers/questions/6085786/foundry-agent-service-tools-in-uae-north#answer-13070769) | Microsoft Q&A | **pending** |
 | 2026-12-02 | Online Support | [Foundry conversations return 404 after ~60 days (retención de conversaciones)](https://learn.microsoft.com/en-us/answers/questions/6067226/foundry-conversations-return-404-after-60-days-eve#answer-13074491) | Microsoft Q&A | **pending** |
@@ -78,6 +78,25 @@ Tracker público de contribuciones comunitarias hacia Microsoft MVP
 | 2026-12-05 | Open Source / Sample Code | [MicrosoftDocs/m365copilot-docs PR #154: Fix the Work IQ application ID in the A2A quickstart (issue #134)](https://github.com/MicrosoftDocs/m365copilot-docs/pull/154) | GitHub | Abierto al 2026-12-05. CLA firmado; revisión pendiente. |
 | 2026-12-05 | Open Source / Sample Code | [MicrosoftDocs/azure-docs PR #128963: Follow up on the auditAction docs and fix the MFA tutorial](https://github.com/MicrosoftDocs/azure-docs/pull/128963) | GitHub | Abierto al 2026-12-05. CLA firmado; revisión pendiente (label do-not-merge hasta la revisión de contenido). |
 | 2026-12-05 | Open Source / Sample Code | [MicrosoftDocs/power-platform PR #2917: Use Copilot Credits instead of messages in PAYG, licensing FAQ and SAP templates](https://github.com/MicrosoftDocs/power-platform/pull/2917) | GitHub | Abierto al 2026-12-05. CLA firmado; revisión pendiente. |
+| 2026-12-07 | Online Support | [Microsoft Q&A: Is this Copilot Studio architecture supported for users without a Copilot licence](https://learn.microsoft.com/en-us/answers/questions/6094258/is-this-copilot-studio-architecture-supported-for#answer-13081738) | Microsoft Q&A | pending |
+| 2026-12-07 | Online Support | [Microsoft Q&A: Clarification required, Copilot Chat Basic licensing for skills in Agent Builder](https://learn.microsoft.com/en-us/answers/questions/6094129/clarification-required-copilot-chat-basic-licensin#answer-13081739) | Microsoft Q&A | pending |
+| 2026-12-09 | Article/Blog | [auditAction, ahora en Learn (Azure Policy)](https://www.linkedin.com/feed/update/urn:li:activity:7536447137472024576/) | LinkedIn | LinkedIn al 2026-12-13: 60 impresiones, 2 reacciones, 0 comentarios, 0 reposts, 21 vistas de video (17 s promedio) |
+| 2026-12-09 | Online Support | [Microsoft Q&A: whisper 001 retirement date conflict (Learn 2026-12-15 vs portal/Models API 2027-02-26)](https://learn.microsoft.com/en-us/answers/questions/6096500/whisper-001-retirement-date-conflict-learn-docs-sa#answer-13085047) | Microsoft Q&A | pending |
+| 2026-12-09 | Online Support | [Microsoft Q&A: Agent Credit Usage exceeded the monthly limit by nearly 2x](https://learn.microsoft.com/en-us/answers/questions/6093872/agent-credit-usage-exceeded-the-monthly-limit-by-n#answer-13085049) | Microsoft Q&A | pending |
+| 2026-12-09 | Open Source / Sample Code | [Use Az PowerShell to provision the API Management Data Plane service principal](https://github.com/MicrosoftDocs/azure-docs/pull/128969) | GitHub | PR abierto el 2026-12-09 |
+| 2026-12-09 | Open Source / Sample Code | [Use Copilot Credits as the agent unit in pay-as-you-go usage and billing](https://github.com/MicrosoftDocs/power-platform/pull/2918) | GitHub | PR abierto el 2026-12-09 |
+| 2026-12-09 | Open Source / Sample Code | [Use Microsoft Graph PowerShell in the auto-claim license scripts](https://github.com/MicrosoftDocs/power-platform/pull/2919) | GitHub | PR abierto el 2026-12-09 |
+| 2026-12-10 | Article/Blog | [El nodo Agent de los workflows de Copilot Studio devuelve archivos](https://www.linkedin.com/feed/update/urn:li:activity:7536809260773548032/) | LinkedIn | LinkedIn al 2026-12-13: 133 impresiones, 1 reacciones, 0 comentarios, 0 reposts |
+| 2026-12-11 | Article/Blog | [El nodo Code (Python) de los workflows de Copilot Studio (preview)](https://www.linkedin.com/feed/update/urn:li:activity:7537172037664993280/) | LinkedIn | LinkedIn al 2026-12-13: 92 impresiones, 2 reacciones, 0 comentarios, 0 reposts, 31 vistas de video (30 s promedio) |
+| 2026-12-14 | Article/Blog | [Memoria en Copilot Studio, en disponibilidad general](https://www.linkedin.com/feed/update/urn:li:activity:7538260474027663361/) | LinkedIn | **pending** |
+| 2026-12-15 | Article/Blog | [MCP apps en Copilot Studio (preview)](https://www.linkedin.com/feed/update/urn:li:activity:7538620453171585024/) | LinkedIn | **pending** |
+| 2026-12-15 | Article/Blog | [Badge Claude Academy: Deploying Claude Enterprise with confidence](https://www.linkedin.com/feed/update/urn:li:share:7538737523544678400/) | LinkedIn | **pending** |
+| 2026-12-16 | Article/Blog | [Registro de plugins de Microsoft en disponibilidad general en Word y Excel](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538963008501374976/) | LinkedIn | **pending** |
+| 2026-12-16 | Open Source / Sample Code | [Use Az PowerShell cmdlets in the cloud consistency article](https://github.com/MicrosoftDocs/azure-docs/pull/128987) | GitHub | PR abierto el 2026-12-16 |
+| 2026-12-16 | Open Source / Sample Code | [Fix typos and use the Microsoft Entra ID name](https://github.com/MicrosoftDocs/azure-docs/pull/128988) | GitHub | PR abierto el 2026-12-16 |
+| 2026-12-16 | Open Source / Sample Code | [Use --json-auth instead of the deprecated --sdk-auth in AGIC articles](https://github.com/MicrosoftDocs/azure-docs/pull/128989) | GitHub | PR abierto el 2026-12-16 |
+| 2026-12-17 | Article/Blog | [Inyección de prompt: qué es y qué protege a un agente de Copilot Studio](https://www.linkedin.com/feed/update/urn:li:share:7539344543008075776/) | LinkedIn | **pending** |
+| 2026-12-18 | Article/Blog | [GPT-6.3 Astra llega a Microsoft Copilot (multi-modelo, Work IQ y gobierno IT)](https://www.linkedin.com/feed/update/urn:li:activity:7539696488939958272/) | LinkedIn | **pending** |
 
 ## Repo
 
