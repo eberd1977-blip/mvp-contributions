@@ -580,7 +580,7 @@
   area: Azure Policy
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7536447137472024576/"
-  metric: "LinkedIn al 2026-12-13: 60 impresiones, 2 reacciones, 0 comentarios, 0 reposts, 21 vistas de video (17 s promedio)"
+  metric: "LinkedIn al 2026-12-20: 66 impresiones, 31 miembros alcanzados, 2 reacciones, 0 comentarios, 0 reposts, 23 vistas de video (16 s promedio)"
   role: Author
   impact: "Post comunitario con video sobre el efecto auditAction de Azure Policy, ya documentado en Learn tras el PR de Eber. Publicado el 2026-12-09 a las 12:10 hora de Argentina."
   status: published
@@ -640,7 +640,7 @@
   area: Copilot Studio (workflows, nodo Agent)
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7536809260773548032/"
-  metric: "LinkedIn al 2026-12-13: 133 impresiones, 1 reacciones, 0 comentarios, 0 reposts"
+  metric: "LinkedIn al 2026-12-20: 200 impresiones, 125 miembros alcanzados, 1 reacción, 0 comentarios, 0 reposts"
   role: Author
   impact: "Post comunitario con captura sobre el nodo Agent de los workflows de Copilot Studio, que ahora puede devolver archivos (Word, Excel, PowerPoint, PDF, CSV). Publicado el 2026-12-10 a las 12:09 hora de Argentina."
   status: published
@@ -650,7 +650,7 @@
   area: Copilot Studio (workflows, nodo Code)
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7537172037664993280/"
-  metric: "LinkedIn al 2026-12-13: 92 impresiones, 2 reacciones, 0 comentarios, 0 reposts, 31 vistas de video (30 s promedio)"
+  metric: "LinkedIn al 2026-12-20: 133 impresiones, 55 miembros alcanzados, 2 reacciones, 0 comentarios, 0 reposts, 41 vistas de video (25 s promedio)"
   role: Author
   impact: "Post comunitario con video sobre el nodo Code (preview) de los workflows de Copilot Studio, que corre Python 3.12 en un sandbox aislado. Publicado el 2026-12-11 a las 12:15 hora de Argentina."
   status: published
@@ -660,7 +660,7 @@
   area: Copilot Studio
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7538260474027663361/"
-  metric: ""
+  metric: "LinkedIn al 2026-12-20: 58 impresiones, 26 miembros alcanzados, 2 reacciones, 0 comentarios, 0 reposts, 13 vistas de video (2 min 8 s promedio)"
   role: Author
   impact: "Post comunitario con video sobre la memoria de los agentes con el Microsoft Copilot harness en Copilot Studio. Publicado el 2026-12-14 a las 12:16 hora de Argentina."
   status: published
@@ -670,7 +670,7 @@
   area: Copilot Studio (MCP apps)
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7538620453171585024/"
-  metric: ""
+  metric: "LinkedIn al 2026-12-20: 225 impresiones, 135 miembros alcanzados, 3 reacciones, 0 comentarios, 0 reposts"
   role: Author
   impact: "Post comunitario con captura sobre MCP apps (preview) en Copilot Studio: los agentes muestran interfaces interactivas de servidores MCP adentro del chat de Microsoft Copilot. Publicado el 2026-12-15 a las 12:06 hora de Argentina."
   status: published
@@ -680,7 +680,7 @@
   area: Credenciales (Claude Academy)
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:share:7538737523544678400/"
-  metric: ""
+  metric: "LinkedIn al 2026-12-20: 166 impresiones, 94 miembros alcanzados, 5 reacciones, 1 comentario, 0 reposts"
   role: Author
   impact: "Post personal con el badge de Claude Academy (Anthropic) sobre despliegue empresarial de Claude. Publicado el 2026-12-15 cerca de las 19:52 hora de Argentina, a pedido de Eber."
   status: published
@@ -690,7 +690,7 @@
   area: Microsoft 365 Copilot (plugins)
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538963008501374976/"
-  metric: ""
+  metric: "LinkedIn al 2026-12-20: 54 impresiones, 26 miembros alcanzados, 2 reacciones, 0 comentarios, 0 reposts, 20 vistas de video (59 s promedio)"
   role: Author
   impact: "Post comunitario con video animado sobre el registro de plugins de Microsoft, en disponibilidad general en Word y Excel: los mismos plugins de la app de Copilot y de Cowork disponibles en el archivo donde ya se trabaja. Publicado el 2026-12-16 a las 12:09 hora de Argentina."
   status: published
@@ -730,7 +730,7 @@
   area: Copilot Studio (seguridad)
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:share:7539344543008075776/"
-  metric: ""
+  metric: "LinkedIn al 2026-12-20: 78 impresiones, 37 miembros alcanzados, 0 reacciones, 0 comentarios, 0 reposts"
   role: Author
   impact: "Post personal con imagen sobre la inyección de prompt directa e indirecta y las capas de protección de los agentes de Copilot Studio. Publicado el 2026-12-17 cerca de las 12:03 hora de Argentina, aprobado por Eber el 16/12."
   status: published
@@ -741,7 +741,62 @@
   area: Microsoft Copilot & Copilot Studio
   language: Spanish
   url: "https://www.linkedin.com/feed/update/urn:li:activity:7539696488939958272/"
-  metric: ""
+  metric: "LinkedIn al 2026-12-20: 52 impresiones, 27 miembros alcanzados, 2 reacciones, 0 comentarios, 0 reposts, 24 vistas de video (55 s promedio)"
   role: Author
   impact: "Post con video animado (17 s, estilo claro Microsoft) sobre la llegada de OpenAI GPT-6.3 Astra a Microsoft Copilot, Copilot Studio (GA) y Work IQ. Publicado el 2026-12-18 cerca de las 11:22 hora de Argentina, aprobado por Eber."
+  status: published
+
+- date: '2026-12-22'
+  type: Webinar/Online Training/Video/Livestream/Podcast
+  title: "El de la nube"
+  area: Azure / Cloud
+  language: Spanish
+  url: ""
+  metric: ""
+  role: Author
+  impact: "Video vertical de humor (1:50) sobre el trabajo en la nube, publicado por Eber en LinkedIn la mañana del 2026-12-22. El Short de YouTube no se subió."
+  status: published
+
+- date: '2026-12-22'
+  type: Article/Blog
+  title: "Hosted agents en tu propio clúster de AKS (public preview) en Microsoft Foundry Agent Service"
+  area: Microsoft Foundry / Azure AKS
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:share:7541218872797024256/"
+  metric: ""
+  role: Author
+  impact: "Post comunitario con imagen sobre hosted agents en AKS propio: mismas APIs de Foundry, con control de red, identidad y capacidad."
+  status: published
+
+- date: '2026-12-23'
+  type: Article/Blog
+  title: "Work IQ: comprensión profunda de archivos en public preview para Copilot Studio"
+  area: Copilot Studio / Work IQ
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:activity:7541513954498625536/"
+  metric: ""
+  role: Author
+  impact: "Post comunitario con video sobre la comprensión profunda de archivos de Work IQ en Copilot Studio y el Work IQ MCP Server, respetando permisos de SharePoint."
+  status: published
+
+- date: '2026-12-24'
+  type: Article/Blog
+  title: "MCT Copilot Demo Tenant: tenant temporal de Microsoft 365 con Copilot para demos"
+  area: Microsoft Copilot / Microsoft 365
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:activity:7541860944457396224/"
+  metric: ""
+  role: Author
+  impact: "Post comunitario con imagen sobre el beneficio MCT de pedir desde el MCT Hub un tenant temporal con Copilot para preparar y dar demos."
+  status: published
+
+- date: '2026-12-25'
+  type: Article/Blog
+  title: "Claude Opus 5.6 y Claude Sonnet 5.6 en disponibilidad general en Microsoft Foundry"
+  area: Microsoft Foundry
+  language: Spanish
+  url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542221594644066304/"
+  metric: ""
+  role: Author
+  impact: "Post comunitario con video animado sobre Claude Opus 5.6 y Sonnet 5.6 en GA en Microsoft Foundry, para repartir el trabajo de un agente entre modelos."
   status: published
